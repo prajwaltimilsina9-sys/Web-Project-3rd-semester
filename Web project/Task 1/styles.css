@@ -1,0 +1,44 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #001122, #a30c97, #1cc8d4); /* Neon blue gradient background */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    position: relative;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ffff; /* Neon glow effect */
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* Circular framing */
+    border: 5px solid #00ffff; /* Neon blue border */
+    box-shadow: 0 0 20px #00ffff; /* Glow effect */
+    margin: 20px 0;
+    object-fit: cover;
+}
+
+p, ol, ul, table {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* Top-right current time */
+#current-time {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 18px;
+    color: #15af74;
+    text-shadow: 0 0 10px #13bb37;
+    font-weight: bold;
+}

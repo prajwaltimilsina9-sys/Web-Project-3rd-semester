@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajwal Timilsina - Personal Web Page</title>
+    <!-- Link to external CSS for page layout -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Internal CSS for text formatting -->
+    <style>
+        p {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #ffffff;
+            margin: 20px 0;
+        }
+        ol, ul {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            color: #ffffff;
+        }
+        table {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 800px;
+            margin: 20px auto;
+            color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #ffffff;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Current time in top right -->
+    <div id="current-time"></div>
+    
+    <!-- Heading with inline CSS for color -->
+    <h1 style="color: #00ffff;">Prajwal Timilsina</h1>
+    
+    <!-- Insert your photo (framed in circle via external CSS) -->
+    <img src="c:\Users\devsp\Documents\Web project\swayambu.jpg" alt="Prajwal Timilsina's Photo">
+    
+    <!-- Paragraph describing yourself -->
+    <p>I am Prajwal Timilsina, a motivated web designer with a strong passion for learning and applying new technologies. I specialize in creating clean, responsive, and user-focused websites using modern web standards. Alongside web design, I have a growing interest in videography and video editing, which allows me to approach digital projects with both technical precision and creative vision. I am committed to continuously improving my skills and delivering high-quality digital experiences.</p>
+    
+    <!-- Ordered list of Hobbies -->
+    <h2>Hobbies</h2>
+    <ol>
+        <li>Exploring and learning new technologies</li>
+        <li>Designing and developing websites</li>
+        <li>Practicing videography and video editing</li>
+        <li>Improving creative and technical skills</li>
+        <li>Staying updated with digital trends</li>
+        <li>Reading Novels/Books</li>
+    </ol>
+    
+    <!-- Unordered list of Skills -->
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML5 and CSS3</li>
+
+         <li>Responsive Web Design</li>
+
+          <li>Basic JavaScript</li>
+
+        <li>Website Layout and UI Design</li>
+
+<li>Video Editing Fundamentals and Colorgrading</li>
+
+    <li>Videography Basics</li>    
+
+<li>Problem Solving and Continuous Learning.</li>
+       
+    </ul>
+    
+    <!-- Hyperlink to favorite website -->
+    <p>Check out my favorite website: <a href="https://Google.com" target="_blank">Google</a></p>
+    
+    <!-- Table for Education -->
+    <h2>Education</h2>
+    <table>
+        <tr>
+            <th>Education Level</th>
+            <th>Institution Name</th>
+            <th>Year</th>
+        </tr>
+        
+        
+        <tr>
+            <td>SEE/SLC</td>
+            <td> Bhanudaya Secondary School</td>
+            <td> 2022</td>
+        </tr>
+        <tr>
+            <td>+2</td>
+            <td>Bhanudaya Secondary School</td>
+            <td>2024</td>
+        </tr>
+        <tr>
+            <td> Bachelor's Degree</td>
+            <td>Birendra Multiple Campus</td>
+            <td>Running</td>
+        </tr>
+    </table>
+    
+    <!-- JavaScript for alert on load and updating current time -->
+    <script>
+        // Alert message when the page loads
+        window.onload = function() {
+            alert("Welcome to Prajwal Timilsina's personal web page!");
+            // Update current time every second
+            setInterval(function() {
+                const now = new Date();
+                document.getElementById("current-time").innerHTML = now.toLocaleTimeString();
+            }, 1000);
+        };
+    </script>
+</body>
+</html>

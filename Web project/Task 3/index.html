@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Entry</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="date" id="date"></div>
+
+    <div class="form-group">
+        <label>Product:</label>
+        <input type="text" id="pname">
+    </div>
+
+    <div class="form-group">
+        <label>Price:</label>
+        <input type="number" id="pprice">
+    </div>
+
+    <button onclick="addProduct()">Add to Cart</button>
+
+    <h3>Product Table</h3>
+
+    <table border="1">
+        <tr>
+            <th>Product Name</th>
+            <th>Product Price (Rs.)</th>
+        </tr>
+        <tbody id="tableBody"></tbody>
+        <tr class="total-row">
+            <td><b>Total</b></td>
+            <td id="total">0</td>
+        </tr>
+    </table>
+
+    <button class="calc-btn" onclick="calculateTotal()">Calculate Total</button>
+
+    <script>
+        var products = [];
+
+        function addProduct() {
+            var name = document.getElementById("pname").value;
+            var price = parseInt(document.getElementById("pprice").value);
+
+            if (name === "" || isNaN(price)) {
+                alert("Please enter a valid product name and price!");
+                return;
+            }
+
+            products.push({ name: name, price: price });
+
+            var table = document.getElementById("tableBody");
+            var row = table.insertRow();
+            row.insertCell(0).innerHTML = name;
+            row.insertCell(1).innerHTML = price;
+
+            // Popup after adding to cart
+            alert("Product added to cart successfully!");
+
+            document.getElementById("pname").value = "";
+            document.getElementById("pprice").value = "";
+        }
+
+        function calculateTotal() {
+            var sum = 0;
+            for (var i = 0; i < products.length; i++) {
+                sum += products[i].price;
+            }
+
+            document.getElementById("total").innerHTML = sum;
+
+            // Popup showing total
+            alert("Total amount is Rs. " + sum);
+        }
+
+        // Date display
+        var today = new Date();
+        document.getElementById("date").innerHTML =
+            "Date: " + today.toDateString();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+/* Page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e4f0a0;   /* adjustable background color */
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Date text */
+.date {
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* Form layout */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+    display: inline-block;
+    width: 80px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    max-width: 300px;   /* adjustable for screen size */
+    padding: 8px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 20px;
+    background-color: #1fa971;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #168a5c;
+}
+
+/* Heading */
+h3 {
+    margin-top: 40px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    max-width: 80%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* Total row */
+.total-row {
+    font-weight: bold;
+}
+
+/* Calculate button spacing */
+.calc-btn {
+    margin-top: 20px;
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    table {
+        max-width: 100%;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+    }
+}
